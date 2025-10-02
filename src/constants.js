@@ -1,0 +1,1 @@
+export const DB_NAME = "2nd-Brain-2.0"
